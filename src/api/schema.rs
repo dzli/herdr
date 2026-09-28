@@ -91,6 +91,9 @@ operations::define_operations! {
     AgentPrompt(AgentPromptParams) => "agent.prompt", true, false;
     AgentWait(AgentWaitParams) => "agent.wait", false, false;
     PaneSplit(PaneSplitParams) => "pane.split", true, true;
+    PaneStackCreate(PaneStackCreateParams) => "pane.stack.create", true, true;
+    PaneStackCycle(PaneStackCycleParams) => "pane.stack.cycle", true, true;
+    PaneStackSelectAt(PaneStackSelectAtParams) => "pane.stack.select_at", true, true;
     PaneSwap(PaneSwapParams) => "pane.swap", true, true;
     PaneMove(PaneMoveParams) => "pane.move", true, false;
     PaneZoom(PaneZoomParams) => "pane.zoom", true, true;
